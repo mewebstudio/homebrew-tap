@@ -6,25 +6,25 @@ cask "conductor-cli" do
     end
   end
 
-  version "0.1.10"
+  version "0.1.11"
 
   on_macos do
     on_arm do
-      sha256 "0882b159bed2140579adc578979dee0e85463c588b36166a33ec12d422b5c135"
+      sha256 "5e5a11fc2bfda797d363e440e35f41aaa9f33a3c4c7e878971755d64791df845"
       url "https://github.com/mewebstudio/conductor-cli/releases/download/#{version}/conductor-cli_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "910f9fa130587338e35d59c035668b7116f19072494a80b3852196ae6a26a8ae"
+      sha256 "91e9945dd24d8f9f27d6609532ce5c6972ca429e54cadc20d8eb7ae60626f0c7"
       url "https://github.com/mewebstudio/conductor-cli/releases/download/#{version}/conductor-cli_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "9b3a4a62f33995afb3c0d96e6de2a5243f226a9b0c58c9716f82d8eaa5cf3546"
+      sha256 "59fe7f509a4f38133430af19f633ced2ba728c3c1300d5999f0eecf3ed728a31"
       url "https://github.com/mewebstudio/conductor-cli/releases/download/#{version}/conductor-cli_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "58253df0b81019985b15610147d57edb273531b82c18876a5746aa806023d73f"
+      sha256 "200ada29580a6a311f809016ef75f3186530306d899e67b388c999f3f94c8cb3"
       url "https://github.com/mewebstudio/conductor-cli/releases/download/#{version}/conductor-cli_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -39,5 +39,5 @@ cask "conductor-cli" do
 
   binary "conductor"
 
-  # No zap stanza required
+  zap :not_required
 end
